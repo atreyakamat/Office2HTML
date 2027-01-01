@@ -60,8 +60,8 @@ src/
 
 1. Clone the repository:  
    ```bash
-   git clone <repository_url>
-   cd <repository_folder>
+   git clone https://github.com/atreyakamat/Office2HTML.git
+   cd Office2HTML
    ```
 
 2. Compile the Java files:  
